@@ -7,14 +7,13 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     // GitHub Pages serves this project under /<repository-name>/.
-      return {
     base:
       process.env.GITHUB_ACTIONS === 'true'
         ? '/Silicon-Light-The-Hardware-Evolution-Lab/'
         : '/',
     plugins: [
-    plugins: [
       react(),
+      
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." still resolve in production builds.
