@@ -5,12 +5,13 @@ import path from 'path';
 import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
-    base: process.env.GITHUB_ACTIONS === 'true'
-      ? '/Silicon-Light-The-Hardware-Evolution-Lab/'
-      : '/',
-    plugins: [
-      react(),
-      tailwindcss(),
+  base: process.env.GITHUB_ACTIONS === 'true'
+    ? '/Silicon-Light-The-Hardware-Evolution-Lab/'
+    : '/',
+  plugins: [
+    react(),
+    tailwindcss(),
+    // preserve the existing asset-copy plugin and the rest of the config here
       // keep the rest of your existing configuration here
 
       // Copies src/assets into dist/ so root-relative URLs like
