@@ -1,0 +1,6 @@
+{
+  "name": "Silicon & Light: The Hardware Evolution Lab",
+  "description": "Interactive educational hardware physics simulator exploring how early bulbs, mirrors, radio waves, and CRT picture tubes evolved into parallel GPUs, EMI validation labs, and AI data centers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
